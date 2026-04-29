@@ -1,0 +1,144 @@
+.dropbox {
+    width: 100%;
+    height: 200px;
+    border: 2px dashed #007bff;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    color: #007bff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .dropbox:hover {
+    background-color: #e9ecef;
+  }
+
+  .dropzone-desc {
+    text-align: center;
+  }
+
+  .dropzone-desc i {
+    font-size: 40px;
+  }
+
+  .modal-content {
+    padding: 20px;
+  }
+.box-wrap {
+    padding: 0px 16px;
+  }
+
+  table.dataTable tbody th, table.dataTable tbody td {
+    padding: 5px 49px;
+}
+.action-button {
+  min-width: 100px; /* Adjust as needed for same width */
+}
+table.dataTable thead>tr>th.sorting, table.dataTable thead>tr>th.sorting_asc, table.dataTable thead>tr>th.sorting_desc, table.dataTable thead>tr>th.sorting_asc_disabled, table.dataTable thead>tr>th.sorting_desc_disabled, table.dataTable thead>tr>td.sorting, table.dataTable thead>tr>td.sorting_asc, table.dataTable thead>tr>td.sorting_desc, table.dataTable thead>tr>td.sorting_asc_disabled, table.dataTable thead>tr>td.sorting_desc_disabled {
+  cursor: pointer;
+  position: relative;
+  padding-right: 11px;
+}
+  @media (max-width: 768px) {
+    input[type=checkbox] {
+      transform: scale(1);
+      margin: auto;
+      display: block;
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    th,
+    td {
+      text-align: center;
+      /* Center align content in table cells */
+    }
+  }
+  table,
+  th,
+  td {
+    font-size: 12px !important;
+  }
+  @media (min-width: 769px) {
+    input[type=checkbox] {
+      transform: scale(1);
+      margin: auto;
+      display: block;
+      text-align: center;
+      margin-top: 5px;
+    }
+
+    th,
+    td {
+      text-align: center;
+      /* Center align content in table cells */
+    }
+  }
+  /* General table styling */
+  table,
+  td,
+  th {
+    text-align: left;
+    text-transform: capitalize;
+  }
+
+  /* Table header styling */
+  table thead tr {
+    background-color: #1569C7;
+    color: #fff;
+  }
+
+  /* Table body styling */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    /* border-radius: 16px 16px 0px 0px; */
+    overflow: hidden;
+  }
+
+  table tbody tr td {
+    border: 1px solid #ddd;
+  }
+  .table thead th {
+    vertical-align: bottom;
+    border-bottom: 1px solid #dee2e6;
+}
+  th,
+  td {
+    padding: 5px;
+    white-space: nowrap;
+  }
+
+  table tbody tr:nth-child(odd) {
+    background: #eee;
+    color: #000;
+    font-weight: 500;
+  }
+  .box-wrap {
+    padding: 0px 16px;
+  }
+  .container {
+    padding: 50px 5%;
+  }
+  .loader-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    display: none; /* Initially hidden */
+}
+
+.spinner-border {
+    width: 4rem;
+    height: 4rem;
+}
